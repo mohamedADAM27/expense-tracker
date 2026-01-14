@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!--
+  File: index.html
+  Purpose: Landing / Dashboard page for the Expense Tracker app.
+           Shows app intro, quick overview, and navigation to the tracker page.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker - Dashboard</title>
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-root page-dashboard">
+    <!-- Top Bar -->
+    <header class="app-header">
+      <div class="app-logo">
+        <span class="app-logo__accent">€</span>
+        <span class="app-logo__text">Expense Tracker</span>
+      </div>
+
+      <nav class="app-nav" aria-label="Main navigation">
+        <button class="nav-link nav-link--active" data-nav="home">
+          Home
+        </button>
+        <button class="nav-link" data-nav="tracker">
+          Tracker
+        </button>
+      </nav>
+
+      <!-- Theme Toggle -->
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Toggle dark and light mode"
+        aria-pressed="false"
+      >
+        <span class="theme-toggle__track">
+          <span class="theme-toggle__thumb"></span>
+        </span>
+        <span class="theme-toggle__icon theme-toggle__icon--sun">☀</span>
+        <span class="theme-toggle__icon theme-toggle__icon--moon">🌙</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="app-main">
+      <section class="hero-card glass-card" aria-labelledby="hero-title">
+        <div class="hero-card__content">
+          <h1 id="hero-title" class="hero-card__title">
+            Track your spending with clarity.
+          </h1>
+          <p class="hero-card__subtitle">
+            A simple, beautiful, and fast way to stay on top of your daily
+            expenses. No sign-up. No clutter. Just the essentials.
+          </p>
+
+          <div class="hero-card__actions">
+            <button
+              class="btn btn--primary"
+              type="button"
+              id="open-tracker-btn"
+            >
+              Open Tracker
+            </button>
+            <button
+              class="btn btn--ghost"
+              type="button"
+              id="view-summary-btn"
+            >
+              View Summary
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-card__stats" aria-label="Expense summary">
+          <div class="stat-card glass-subcard">
+            <h2 class="stat-card__title">Current total</h2>
+            <p class="stat-card__value" id="dashboard-total">
+              $0.00
+            </p>
+            <p class="stat-card__hint">
+              Based on your saved expenses.
+            </p>
+          </div>
+
+          <div class="stat-card glass-subcard">
+            <h2 class="stat-card__title">Entries</h2>
+            <p class="stat-card__value" id="dashboard-count">
+              0
+            </p>
+            <p class="stat-card__hint">
+              Number of tracked expenses.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="info-grid" aria-label="How it works">
+        <article class="info-card glass-subcard">
+          <h2 class="info-card__title">1. Add expenses</h2>
+          <p class="info-card__body">
+            Quickly log your spending with a name, amount, and category.
+            Everything stays on your device using LocalStorage.
+          </p>
+        </article>
+
+        <article class="info-card glass-subcard">
+          <h2 class="info-card__title">2. See totals</h2>
+          <p class="info-card__body">
+            Your total updates instantly as you add or remove expenses, giving
+            you a clear overview of your habits.
+          </p>
+        </article>
+
+        <article class="info-card glass-subcard">
+          <h2 class="info-card__title">3. Stay in control</h2>
+          <p class="info-card__body">
+            Switch between light and dark mode, and pick up where you left off
+            anytime.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p class="app-footer__text">
+        Built with HTML, CSS, and JavaScript. Data stays in your browser.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>
+
+
